@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TRACO - About Us</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <style>
+ 
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: white;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: #000;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #caff00;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+       
+    }
+
+    nav ul li {
+      margin-left: 30px;
+      gap:50px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 24px;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #caff00;
+    }
+
+
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url('cityscape-financial-bg.jpg') no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 10, 30, 0.7);
+  z-index: 1;
+}
+
+
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  text-align: center;
+  background: rgba(20, 20, 40, 0.6);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+}
+
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color:black;
+
+}
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color:#BAFD02;
+}
+p {
+  font-size: 1.7rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+
+@media (max-width: 768px) {
+  .content {
+    padding: 1.5rem;
+  }
+  h1 {
+    font-size: 2.2rem;
+  }
+  h2 {
+    font-size: 1.6rem;
+  }
+  p {
+    font-size: 1rem;
+  }
+}
+
+.pic{
+  display:flex;
+  width:100%;
+  height:70vh;
+  border-radius: 25px;
+  position: relative;
+}
+.text{
+  position: absolute;
+top:200px;
+left:400px;
+}
+.section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 2rem;
+  gap: -4rem;
+  border-bottom: 1px solid #ddd;
+}
+
+
+.image-container {
+  flex: 1 1 400px;
+  max-width: 500px;
+
+}
+.image-container img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+
+.text-container {
+  flex: 1 1 400px;
+  max-width: 500px;
+  height:300px;
+  background-color: white;
+  
+}
+.text-container h2 {
+  font-size: 2rem;
+  padding:10px;
+  color: #0055aa;
+  margin-bottom: 1rem;
+}
+.text-container p {
+  font-size: 1.6rem;
+  padding:10px 12px;
+  line-height: 1.6;
+  color:black;
+}
+
+
+@media (max-width: 768px) {
+  .section {
+    flex-direction: column;
+    text-align: center;
+  }
+  .text-container h2 {
+    font-size: 1.6rem;
+  }
+  .text-container p {
+    font-size: 1rem;
+  }
+}
+
+.features {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+.features h1 {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color:white;
+}
+
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+
+.feature-box {
+  background-color: white;
+  width:300px;
+  height:300px;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,255,255,0.1);
+  transition: transform 0.3s ease;
+  color:black;
+}
+.feature-box:hover {
+  transform: translateY(-5px);
+}
+.feature-box img {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 1rem;
+}
+.feature-box h2 {
+  font-size: 1.6rem;
+  line-height: 1.5;
+  color: #070C0E;
+}
+
+@media (max-width: 600px) {
+  .features h1 {
+    font-size: 2rem;
+  }
+  .feature-box h2 {
+    font-size: .8rem;
+  }
+}
+
+ .footer {
+  background-color: #111;
+  color: #eee;
+  border:2px solid white;
+  margin:2px;
+  padding: 40px 20px;
+}
+
+.footer-columns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 22px;
+}
+
+.column h3,
+.newsletter h3 {
+  margin-bottom: 15px;
+  font-size: 26px;
+  color: #fff;
+}
+
+.column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.column ul li {
+  margin-bottom: 10px;
+}
+
+.column ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.column ul li a:hover {
+  color: #fff;
+}
+
+
+.newsletter form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+
+.tagline {
+  margin-top: 10px;
+  
+  color: #aaa;
+}
+
+
+@media (max-width: 768px) {
+  .hero .image-container,nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero img {
+    width: 90%;
+  }
+
+  .footer-columns {
+    flex-direction: column;
+  }
+}
+.logo-icon{
+  display: flex;
+  flex-direction: column;
+}
+.icons{
+  display:flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.newsletter-bar {
+  display: flex;
+  width: 100%;
+  max-width: 500px;
+  margin: 40px auto;
+  border-radius: 50px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.newsletter-bar input[type="email"] {
+  flex: 1;
+  padding: 12px 16px;
+  border: none;
+  font-size: 16px;
+  background-color: #fff;
+  color: #333;
+}
+
+.newsletter-bar input::placeholder {
+  color: #999;
+}
+
+.newsletter-bar button {
+  padding: 12px 24px;
+  background-color: #caff00;
+  color: black;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.newsletter-bar button:hover {
+  background-color: #28a428;
+}
+
+
+
+
+    </style>
+<body>
+
+  <nav>
+    <div class="logo"><img src="traco.png"></div>
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="blogs.html">Blogs</a></li>
+      <li><a href="partner.html">Become a Partner</a></li>
+    </ul>
+  </nav><br><br><br><br>
+
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="content">
+      <img src="7.jpg" alt="hero-page" class="pic">
+      <h1 class="text">About <span style="color:#8ff14e">TRACO</h1><br><br>
+      <h2>Who are We?</h2>
+      <p>
+        With over 20 years of experience in the financial markets, we’re more than just a trading platform — we’re a trusted partner in your trading journey.
+      </p>
+      <p>
+        Built on transparency, performance, and community, we’re here to help you trade smarter and grow stronger — every step of the way.
+      </p>
+    </div>
+  </section><br><br>
+
+  <section class="section mission">
+    <div class="image-container">
+      <img src="15.png" alt="Teamwork Mission Image" />
+    </div><br><br>
+    <div class="text-container">
+      <h2>Our Mission</h2>
+      <p>
+        To empower traders at all levels with cutting-edge tools, expert guidance, and funding opportunities that unlock real potential.
+      </p>
+    </div>
+  </section><br><br>
+
+  <section class="section vision">
+   
+    <div class="text-container">
+      <h2>Our Vision</h2>
+      <p>
+        We envision a future where financial opportunity is accessible, transparent, and driven by innovation — empowering traders to grow, connect, and succeed.
+      </p>
+           </div>
+           <div class="image-container">
+      <img src="15.png" alt="Teamwork Vision Image" />
+    </div>
+  </section>
+
+   <section class="features">
+    <h1>Why Choose <span style="color:#BAFD02">TRACO</h1>
+    <div class="feature-grid">
+      <div class="feature-box">
+        <img src="research.png" alt="Research Icon" />
+        <h2>Research & Recommended Stock</h2>
+      </div>
+      <div class="feature-box">
+        <img src="community.png" alt="Community Icon" />
+        <h2>Join Our Community of 5 Million+ Happy Investors</h2>
+      </div>
+      <div class="feature-box">
+        <img src="investment.png" alt="Platform Icon" />
+        <h2>Invest in All-in-one Platform</h2>
+      </div>
+      <div class="feature-box">
+        <img src="branches.png" alt="Service Icon" />
+        <h2>Get Personalized Service at 160+ Branches in India</h2>
+      </div>
+    </div>
+  </section><br><br>
+
+    <footer class="footer">
+    <div class="footer-columns">
+      <div class="column">
+        <div class="logo-icon">
+        <img src="traco.png" class="traco">
+        <div class="icons">
+        <i class="fa-brands fa-facebook" style="font-size: 36px;background-color:#caff00;color:black;border-radius: 50px;" ></i>
+        <i class="fa fa-twitter" style="font-size: 36px;background-color:#caff00;color:black;border-radius: 50px;"></i>
+        <i class="fa fa-instagram"  style="font-size: 36px;background-color:#caff00;color:black;border-radius: 50px;"></i>
+        </div></div></div>
+      <div class="column">
+        <h3>Home</h3>
+        <ul>
+          <li><a href="#">Trade Investor</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Blogs</a></li>
+          <li><a href="#">Become a Partner</a></li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>Information</h3>
+        <ul>
+          <li><a href="#">Market Explore</a></li>
+          <li><a href="#">Ready Token</a></li>
+          <li><a href="#">Main Option</a></li>
+          <li><a href="#">File Checking</a></li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#">FAQ's</a></li>
+          <li><a href="#">Blogs</a></li>
+          <li><a href="#">Doc</a></li>
+          <li><a href="#">Press Kit</a></li>
+        </ul>
+      </div>
+      <div class="newsletter">
+        <h3>Newsletter</h3>
+        <form>       
+               <div class="newsletter-bar">
+  <input type="email" placeholder="Enter Your Email" />
+  <button type="submit">Subscribe</button>
+</div></form>
+NFT's are Transforming this way<br>Commerced is Transacted
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRACO Layout</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <style>
+    
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: white;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: #000;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #caff00;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+       
+    }
+
+    nav ul li {
+      margin-left: 30px;
+      gap:50px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 24px;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #caff00;
+    }
+
+
+    .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 50px;
+    }
+
+    .text-content {
+      max-width: 50%;
+    }
+
+    .text-content h1 {
+      font-size: 2.5rem;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    .text-content h1 span {
+      color: #b3ff00; /* Neon Green */
+    }
+
+    .text-content p {
+      font-size: 1.2rem;
+      margin-top: 20px;
+      line-height: 1.5;
+    }
+
+    .text-content p span {
+      color: #b3ff00;
+      font-weight: bold;
+    }
+
+    .image-section {
+      position: relative;
+    }
+
+    .image-section img {
+      border-radius: 50%;
+      border: 2px solid #b3ff00;
+      width: 280px;
+      height: 350px;
+      object-fit: cover;
+      background: white;
+      padding: 10px;
+    }
+
+    .star-icon {
+      position: absolute;
+      top: 30px;
+      right: -30px;
+      width: 40px;
+      height: 40px;
+      background-color: #4a3aff;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-size: 20px;
+    }
+
+    /* Bottom tabs */
+    .tabs {
+      display: flex;
+      justify-content: space-around;
+      background: #000;
+      border: 2px solid #b3ff00;
+      width:100%;
+      border-radius: 12px;
+      height:90px;
+      padding: 15px 0;
+    }
+
+    .tab {
+      flex: 1;
+      text-align: center;
+      padding: 10px 12px;
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #b3ff00;
+     
+      border-radius: 20px 20px 0 0;
+    }
+
+    .tab.active {
+      background: #f0f0f0;
+      color: black;
+      width:200px;
+      height:50px;
+      border-radius: 25px;
+    }
+    .card-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 30px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 30px;
+      overflow: hidden;
+      width: 350px;
+      height:90vh;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 25px;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+    }
+
+    .card h2 {
+      position: absolute;
+      margin: 0;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 1.9rem;
+      font-weight: bold;
+      color: black;
+      background: rgba(255,255,255,0.7);
+      padding: 5px 10px;
+      border-radius: 10px;
+    }
+
+    .card-header {
+      position: relative;
+    }
+
+    .card-content {
+      padding: 15px;
+      text-align: left;
+    }
+
+    .meta {
+      font-size: 1rem;
+      color: #555;
+      margin-bottom: 8px;
+    }
+
+    .description {
+      font-size: 1.5rem;
+      color: #333;
+      line-height: 1.4;
+    }
+    .btn{
+      width: 200px;
+      height:50px;
+      background-color: black;
+      color:white;
+      border:2px solid #BAFD02;
+      border-radius: 25px;
+      text-align: center;
+      font-size: 24px;
+
+    }
+
+     .footer {
+  background-color: #111;
+  color: #eee;
+  border:2px solid white;
+  margin:2px;
+  padding: 40px 20px;
+}
+
+.footer-columns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 22px;
+}
+
+.column h3,
+.newsletter h3 {
+  margin-bottom: 15px;
+  font-size: 26px;
+  color: #fff;
+}
+
+.column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.column ul li {
+  margin-bottom: 10px;
+}
+
+.column ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.column ul li a:hover {
+  color: #fff;
+}
+
+
+.newsletter form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+
+.tagline {
+  margin-top: 10px;
+  
+  color: #aaa;
+}
+
+
+@media (max-width: 768px) {
+  .hero .image-container,nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero img {
+    width: 90%;
+  }
+
+  .footer-columns {
+    flex-direction: column;
+  }
+}
+.logo-icon{
+  display: flex;
+  flex-direction: column;
+}
+.icons{
+  display:flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.newsletter-bar {
+  display: flex;
+  width: 100%;
+  max-width: 500px;
+  margin: 40px auto;
+  border-radius: 50px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.newsletter-bar input[type="email"] {
+  flex: 1;
+  padding: 12px 16px;
+  border: none;
+  font-size: 16px;
+  background-color: #fff;
+  color: #333;
+}
+
+.newsletter-bar input::placeholder {
+  color: #999;
+}
+
+.newsletter-bar button {
+  padding: 12px 24px;
+  background-color: #caff00;
+  color: black;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.newsletter-bar button:hover {
+  background-color: #28a428;
+}
+
+a{
+  text-decoration: none;
+  color:#caff00;
+}
+
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo"><img src="traco.png"></div>
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="blogs.html">Blogs</a></li>
+      <li><a href="partner.html">Become a Partner</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="text-content">
+      <h1>Don’t Just Gain info <br><span>Build Knowledge</span></h1>
+      <p>Whether you’re a new investor or a market expert, we’ve got something for everyone at the <span>TRACO</span> blog</p>
+    </div>
+
+    <div class="image-section">
+      <img src="8.jpg" alt="Person">
+      <div class="star-icon">✦</div>
+    </div>
+  </div>
+
+  <div class="tabs">
+    <div class="tab"><a href="stocks.html">Stocks</a></div>
+    <div class="tab "><a href="blogs.html" >Mutual Funds</a></div>
+    <div class="tab active"><a href="finance.html" style="color:black;">Personal Finance</a></div>
+    <div class="tab"><a href="future.html">Futures & Options</a></div>
+  </div><br><br>
+
+  <div class="card-container">
+    
+    <div class="card">
+      <div class="card-header">
+        <img src="27.jpg" alt="SIP Trend">
+        <h2>How to Make 1 Cr</h2>
+      </div>
+      <div class="card-content">
+        <p class="meta">5 Mins Read . 20 May 2025</p>
+        <p class="description">Learn how to create a simple effective budget that helps you control spending and grow</p>
+      </div>
+    </div>
+
+    
+    <div class="card">
+      <div class="card-header">
+        <img src="31.jpg" alt="Nifty Index">
+        <h2>HRA Tax Guide</h2>
+      </div>
+      <div class="card-content">
+        <p class="meta">4 Mins Read . 05 Apr 2025</p>
+        <p class="description">Life is unpredictable discover how an emergency fund can protect finances during</p>
+      </div>
+    </div>
+
+ 
+    <div class="card">
+      <div class="card-header">
+        <img src="32.jpg" alt="TREPS">
+        <h2>Crorepati with<br> $ 10k SIP</h2>
+      </div>
+      <div class="card-content">
+        <p class="meta">2 Mins Read . 20 Jun 2025</p>
+        <p class="description">Starts early, stay consistant see how compounding can turn small investments into</p>
+      </div>
+    </div>
+
+  </div>
+  <br><br>
+  <center><button class="btn" value="submit">More <i class="fa fa-arrow-down" aria-hidden="true"></i></button></center>
+  <br><br>
+
+  <footer class="footer">
+    <div class="footer-columns">
+      <div class="column">
+        <div class="logo-icon">
+        <img src="traco.png" class="traco">
+        <div class="icons">
+        <i class="fa-brands fa-facebook" style="font-size: 36px;background-color:#caff00;color:black;border-radius: 50px;" ></i>
+        <i class="fa fa-twitter" style="font-size: 36px;background-color:#caff00;color:black;border-radius: 50px;"></i>
+        <i class="fa fa-instagram"  style="font-size: 36px;background-color:#caff00;color:black;border-radius: 50px;"></i>
+        </div></div></div>
+      <div class="column">
+        <h3>Home</h3>
+        <ul>
+          <li><a href="#">Trade Investor</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Blogs</a></li>
+          <li><a href="#">Become a Partner</a></li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>Information</h3>
+        <ul>
+          <li><a href="#">Market Explore</a></li>
+          <li><a href="#">Ready Token</a></li>
+          <li><a href="#">Main Option</a></li>
+          <li><a href="#">File Checking</a></li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#">FAQ's</a></li>
+          <li><a href="#">Blogs</a></li>
+          <li><a href="#">Doc</a></li>
+          <li><a href="#">Press Kit</a></li>
+        </ul>
+      </div>
+      <div class="newsletter">
+        <h3>Newsletter</h3>
+        <form>       
+               <div class="newsletter-bar">
+  <input type="email" placeholder="Enter Your Email" />
+  <button type="submit">Subscribe</button>
+</div></form>
+NFT's are Transforming this way<br>Commerced is Transacted
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

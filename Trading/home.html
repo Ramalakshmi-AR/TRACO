@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRACO</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: white;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: #000;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #caff00;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+    }
+
+    nav ul li {
+      margin-left: 30px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 24px;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #caff00;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 80px;
+      background: url(heropage.avif) no-repeat center center/cover;
+      position: relative;
+    }
+
+    .hero-content {
+      max-width: 600px;
+      z-index: 2;
+    }
+
+    .hero-content h3 {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 15px;
+      color: #fff;
+    }
+
+    .hero-content h1 {
+      font-size: 38px;
+      font-weight: bold;
+      line-height: 1.4;
+    }
+
+    .highlight {
+      color: #caff00;
+    }
+
+    .hero-right img {
+      width: 700px;
+      height: 600px;
+      border-radius: 12px;
+      z-index: 2;
+    }
+
+   
+     .avatar-group {
+  display: flex;
+  align-items: center;
+}
+
+.avatar-group img {
+  width: 100px;        
+  height: 100px;
+  border-radius: 50%;  
+
+  margin-left: -20px;  
+  object-fit: cover;   
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.avatar-group img:first-child {
+  margin-left: 0; 
+}
+
+.avatar-group img:hover {
+  transform: scale(1.1); 
+  z-index: 10;           
+}
+
+
+
+    .profiles span {
+      font-size: 30px;
+     
+      font-weight: bold;
+      color: #caff00;
+    }
+       
+
+        h1 {
+        font-size: 48px; 
+        background-image: linear-gradient(to right, #caff00,white);
+        -webkit-background-clip: text;
+        background-clip: text; 
+        -webkit-text-fill-color: transparent;
+    }
+    h2{
+        font-size: 30px;
+    }
+    p{
+      font-size: 26px;
+      
+    }
+
+    .icon {
+  position: relative;
+  width: 70px;
+  height: 70px;
+}
+    .circle {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.black {
+  
+
+  border:2px sollid #ccff00;
+  left: -15px; 
+}
+
+.green {
+  background: #ccff00; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.arrow {
+  color: black;
+}
+.hero1 {
+  margin-top: 50px;
+}
+
+.hero1 h1 {
+  font-size: 180px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 
+    0 0 40px #ccff00,   
+    0 0 80px #ccff00,
+    0 0 120px #ccff00;
+  text-align: center;
+}
+
+.text3d-shadow {
+  font-size: 120px;
+  text-align: center;
+  font-weight: bolder;
+  color: #fff;
+  text-shadow: 
+    1px 1px 0 #ccc, 
+    2px 2px 0 #bbb,  
+    3px 3px 0 #aaa,  
+    4px 4px 0 #999,
+    5px 5px 0 #888,
+    6px 6px 0 #777,
+    7px 7px 0 #666,
+    8px 8px 0 #555,
+    9px 9px 10px rgba(0, 0, 0, 0.5); 
+}
+
+.text3d-shadow {
+  margin-top: 50px;
+}
+
+.text3d-shadow h1 {
+  font-size: 180px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 
+    0 0 40px #ccff00,  
+    0 0 80px #ccff00,
+    0 0 120px #ccff00;
+}
+
+.trading-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px;
+  gap: 40px;
+}
+
+
+.content {
+  max-width: 90%;
+}
+
+.intro {
+  font-size: 30px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.highlight {
+  color: #ccff00; 
+  font-weight: 500;
+}
+
+.trusted {
+  font-size: 28px;
+  margin: 20px 0;
+}
+
+.trusted .green {
+  color: #ccff00;
+}
+
+.subtext {
+  font-size: 26px;
+  margin-bottom: 30px;
+  color: #ccc;
+}
+
+.box {
+  background: #ccff00;
+  color: black;
+  display: inline-block;
+  padding: 20px 30px;
+  border-radius: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.box span {
+  display: block;
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.box h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+
+.image img {
+  max-width: 400px;
+  height: auto;
+}
+.text{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.green1{
+    color:#ccff00;
+}
+
+.card-section {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+
+  padding: 60px 20px;
+}
+
+.card {
+  flex: 1;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 8px 15px rgba(70, 70, 70, 0.5);
+  text-align: center;
+  z-index: 1;
+}
+
+.gray {
+  background: linear-gradient(180deg, #333, #111);
+  color: white;
+}
+
+.highlight {
+  background: #ccff00;
+  height:300px;
+  color: black;
+  transform: translateY(-40px); 
+  z-index: 1;
+}
+
+
+.card h2 span {
+  font-size: 32px;
+  font-weight: bold;
+  color: #ccff00;
+}
+
+.highlight h2 span {
+  color: black;
+}
+
+.highlight h3 {
+  margin: 10px 0;
+  font-size: 26px;
+}
+
+
+.learn-more {
+  display: inline-block;
+  margin-top: 15px;
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  border-bottom: 2px solid black;
+  padding-bottom: 2px;
+}
+
+
+.section-title {
+  margin: 40px 0;
+  font-size: 30px;
+  text-align: center;
+}
+
+p{
+    font-size: 26px;
+}
+.highlight1{
+  color:#caff00;
+}
+.tradepic{
+  width:1200px;
+  height:80vh;
+}
+
+.sidebar {
+      width: 250px;
+      background: #2d343b;
+      padding: 20px;
+      height: 150vh;
+      position: relative;
+    }
+
+    .sidebar h2 {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .profile {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .profile img {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      margin-bottom: 10px;
+    }
+
+    .profile h3 {
+      font-size: 16px;
+    }
+
+    .profile p {
+      font-size: 12px;
+      color: #ccc;
+    }
+
+    .sidebar ul {
+      list-style: none;
+    }
+
+    .sidebar ul li {
+      margin: 15px 0;
+      font-size: 20px;
+      cursor: pointer;
+      color: #fff;
+    }
+
+   
+    .chart {
+      flex: 1;
+      padding: 20px;
+      position: absolute;
+    }
+
+    .hr {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+     
+    }
+
+    .hr .account {
+      font-size: 16px;
+    }
+
+    .hr.reset-btn {
+      background: transparent;
+      border: 1px solid #fff;
+      padding: 5px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      color: #fff;
+    }
+
+    .banner {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+     
+    }
+
+    .br {
+      background: #2d343b;
+      padding: 20px;
+      width:200px;
+      height:150px;
+      border-radius: 10px;
+      text-align: center;
+      position: relative;
+      
+    }
+
+    .br h3 {
+      font-size: 14px;
+      color: #ccc;
+      margin-top: 40px;
+    }
+
+    .br p {
+      font-size: 18px;
+      font-weight: bold;
+      color: #c1ff4d;
+      
+    }
+
+    .br small {
+      display: block;
+      margin-top: 5px;
+      font-size: 12px;
+      color: #999;
+    }
+
+    
+    .content {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+    }
+
+    .account-balance,
+    .drawdown {
+      background: #2d343b;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .account-balance h2,
+    .drawdown h2 {
+      font-size: 16px;
+      color: #c1ff4d;
+      text-align: center;
+    }
+
+    .drawdown1 p {
+      font-size: 16px;
+      margin: 8px 0;
+    }
+    .trading-group{
+      width:70px;
+      height:70px;
+      border-radius:50px;
+    }
+    .group{
+      display:flex;
+      flex-direction: row;
+     gap:20px;
+    }
+    .profile>img{
+      position: relative;
+    }
+    
+    .details{
+      width:70px;
+      height:70px;
+      background-color: #c1ff4d;
+      border-radius: 50px;
+      color:black;
+      text-align: center;
+      align-items: center;
+      font-size: 24px;
+      position: absolute;
+      margin-top: -50px;
+      margin-left:50px;
+    }
+
+    .details1{
+      width:70px;
+      height:70px;
+      border:8px solid white;
+      background-color: #c1ff4d;
+      border-radius: 50px;
+      color:black;
+      text-align: center;
+      align-items: center;
+      font-size: 24px;
+      position: absolute;
+      
+    }
+    .br i{
+      position: absolute;
+      text-align: center;
+      top:20px;
+      left:20px;
+    }
+
+    .ab{
+      height:410px;
+      width:650px;
+      border-radius: 25px;
+     
+    }
+    .flex{
+      flex-direction:column;
+    }
+    .drawdown{
+      flex-direction: row;
+      width:250px;
+      height:200px;
+      
+    }
+    .grid-container{
+      display:flex;
+      flex-direction: row;
+      border:15px solid yellowgreen;
+      border-radius: 25px;
+    }
+    .right{
+      display: flex;
+      row-gap: 50px;
+    }
+    .drawdown1{
+      display:flex;
+      flex-direction: row;
+      column-gap: 10px;
+      row-gap: 20px;
+      
+    }
+    .draw{
+      display: flex;
+      flex-direction: column;
+      row-gap: 50px;
+    }
+
+     .gallery {
+      display: flex;
+     flex-direction: row;
+      gap: 20px;
+    }
+
+    .gallery img {
+      width: 400px;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 20px;
+      display: block;
+    }
+     
+
+     .gallery-heading{
+      font-size: 26px;
+      text-align: center;
+      
+     }
+
+     .gallery .pic4{
+      width: 500px;
+     }
+
+     .gallery .pic5{
+      width:700px;
+     }
+
+     .footer {
+  background-color: #111;
+  color: #eee;
+  border:2px solid white;
+  margin:2px;
+  padding: 40px 20px;
+}
+
+.footer-columns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 22px;
+}
+
+.column h3,
+.newsletter h3 {
+  margin-bottom: 15px;
+  font-size: 26px;
+  color: #fff;
+}
+
+.column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.column ul li {
+  margin-bottom: 10px;
+}
+
+.column ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.column ul li a:hover {
+  color: #fff;
+}
+
+
+.newsletter form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+
+.tagline {
+  margin-top: 10px;
+  
+  color: #aaa;
+}
+
+
+@media (max-width: 768px) {
+  .hero .image-container,nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero img {
+    width: 90%;
+  }
+
+  .hero-right img{
+    width: 200px;
+    height:300px;
+  }
+  .footer-columns {
+    flex-direction: column;
+  }
+}
+.logo-icon{
+  display: flex;
+  flex-direction: column;
+}
+.icons{
+  display:flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.newsletter-bar {
+  display: flex;
+  width: 100%;
+  max-width: 500px;
+  margin: 40px auto;
+  border-radius: 50px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.newsletter-bar input[type="email"] {
+  flex: 1;
+  padding: 12px 16px;
+  border: none;
+  font-size: 16px;
+  background-color: #fff;
+  color: #333;
+}
+
+.newsletter-bar input::placeholder {
+  color: #999;
+}
+
+.newsletter-bar button {
+  padding: 12px 24px;
+  background-color: #caff00;
+  color: black;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.newsletter-bar button:hover {
+  background-color: #28a428;
+}
+
+
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo"><img src="traco.png"></div>
+   <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="blogs.html">Blogs</a></li>
+      <li><a href="partner.html">Become a Partner</a></li>
+    </ul>
+  </nav><br><br>
+
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Keep Your Money Safe !!!!</h2>
+      <h1>
+       Build Confidence With <br>
+        Every Single Trade.</h1><br>
+        <h2><span class="highlight">Invest for Your Future</span>
+      </h2><br><br>
+
+      <div class="avatar-group">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="pic1">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="pic2">
+        <img src="https://randomuser.me/api/portraits/men/12.jpg" alt="pic3">
+        <img src="https://randomuser.me/api/portraits/women/55.jpg" alt="pic4">
+        <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="pic5">&nbsp;&nbsp;&nbsp;&nbsp;
+      <p> <span style="color:white; font-size: 36px; font-weight: bold;">500</span>+<br>Realtime Users</p>
+      </div>
+    </div><br><br>
+
+    <div class="hero-right">
+      <img src="26.png" alt="Person">
+    </div>
+  </section><br><br>
+
+  
+    <div class="icon">
+      <div class="circle black"></div>
+      <div class="circle green">
+        <span class="arrow">➜</span>
+      </div>
+    </div>
+    <h2>Your Trading Journey Started Here....</h2>
+  </div><br><br><br>
+
+  
+ <div class="text3d-shadow">
+  <span data-letter="2"><h1>20</h1></span>
+
+  
+</div>
+  
+
+ <section class="trading-section">
+    <div class="content" width="900">
+      <p class="intro">
+        20 years of industry expertise, we've empowered thousands of traders to take control of their financial future. 
+        Our platform <span class="highlight1">
+        combines proven experience with cutting-edge tools to help you trade smarter, faster, and more confidently.</span>
+      </p><br><br>
+<div class="text">
+      <h2 class="trusted">
+        <span class="green1">Your</span> Trusted <br>
+        <span class="green1">Partners of</span> <strong>TRACO</strong>
+      </h2>
+
+      <p class="subtext">
+        Built on trust. Driven by results.<br>
+        Your partner in every market move.
+      </p>
+      </div>
+
+      
+    </div>
+
+    <div class="image">
+      <img src="19.png" alt="Trading Phone">
+    </div>
+  </section><br><br>
+
+
+    <section class="card-section">
+    <div class="card gray">
+      <h2><span>01.</span></h2>
+      <p>Service For Any <br> Level of Expertise.</p>
+    </div>
+
+    <div class="card highlight">
+      <h2><span>02.</span></h2>
+      <h3>Industries Best Practices</h3>
+      <p>
+        We follow the industry's best practices to ensure security, 
+        transparency, and performance at every level. From advanced 
+        risk management to ........
+      </p>
+      <a href="#" class="learn-more">Learn More →</a>
+    </div>
+
+    <div class="card gray">
+      <h2><span>03.</span></h2>
+      <p>Protected By <br> Insurance</p>
+    </div>
+  </section><br><br>
+  <div>
+  <h2 class="section-title">How it Works?</h2>
+  <img src="tradepic.png" class="tradepic">
+  </div>
+
+  <div class="grid-container">
+  <div class="sidebar">
+    <div class="group">
+    <img src="11.png" alt="trading" class="trading-group"><h2>Hiima Trading<br>Group</h2><i class="fa fa-bars" aria-hidden="true"></i><br></div>
+   
+    <div class="profile">
+      <img src="4.jfif" alt="Profile"><i class="fa fa-gear"></i>
+      <h3>Hello John</h3>
+      <p>Johnbenando.gmail.in</p>
+    </div>
+    <ul>
+      <li><i class="fa fa-dashboard"></i> Dashboard</li>
+      <li><i class="fa fa-home" aria-hidden="true"></i> Live Trading Room</li>
+      <li>⚒ Trading Tools</li>
+      <li> FX Calculator</li>
+      <li> News Calendar</li>
+      <li><i class="fa fa-gear"></i> Elite Trader Tools</li>
+      <li>Market Analysis</li>
+      <li>Trading Central plugin</li>
+      <li>Auto Trendline Plugin</li>
+      <li>Support Residence Plt</li>
+      <li><i class="fa fa-users"></i>Mentorship</li>
+      <li>Book a Misting</li>
+
+    </ul>
+  </div>
+
+<div class="right">
+  <div class="chart">
+    <div class="hr">
+      <div class="account">
+        <strong>Account 123456</strong> <span style="color:limegreen;">● Active</span>
+      </div><br><br><br><br><br><br>
+      <div>
+        <strong>Evaluation $15,000</strong>
+        <button class="reset-btn">RESET</button>
+      </div>
+    </div><br><br>
+
+
+    <div class="banner">
+      <div class="br">
+        <div class="details"><i class="fa fa-credit-card" aria-hidden="true"></i></div>
+        <h3>Balance</h3>
+        <p>$15,078.00</p>
+        <small>+55% this Week</small>
+      </div>
+      <div class="br">
+        <div class="details"><i class="fas fa-balance-scale"></i></div>
+        <h3>Equality</h3>
+        <p>$13,485.44</p>
+        <small>-35% this Week</small>
+      </div>
+      <div class="br">
+        <div class="details"><i class="fa-solid fa-shield-plus"></i></div>
+        <h3>Max Risk Capital</h3>
+        <p>$178.00</p>
+        <small>Updated every 10s</small>
+      </div>
+      <div class="br">
+        <div class="details"><i class="fa fa-line-chart" aria-hidden="true"></i></div>
+        <h3>Drawdown Limit</h3>
+        <p>$15,078.00</p>
+        <small>Highest Balance $15,078.00</small>
+      </div>
+    </div><br><br>
+
+   
+    <div class="content">
+      <div class="account-balance">
+        <h2>Account Balance</h2>
+        <p>Monitor Your Account Balance Fluctuation Over Time</p>
+      
+        <div style="height:420px;background:#1e252b;margin-top:10px;border-radius:25px;">
+          <img src="ab.png" alt="account-balance" class="ab">
+        </div>
+      </div>
+
+      <div class="draw">
+      <div class="drawdown">
+        <h2>Drawdown</h2><br>
+        <div class="drawdown1">
+        <div class="flex">
+        <div class="details1">25%</div><br><br><br><br>
+        <p>of Your <br>Balance&nbsp;Left</p>
+         </div>
+         <div class="flex">
+        <div class="details1">31%</div><br><br><br><br>
+        <p>31% of&nbsp;Your <br>Equality&nbsp;Left</p>
+        </div>
+        </div>
+        </div><br><br>
+
+         <div class="drawdown">
+        <h2>Goals</h2><br>
+        <div class="drawdown1">
+        <div class="flex">
+        <div class="details1">11%</div><br><br><br><br>
+        <p>$1,087 of $10,000 <br>Balance&nbsp;Left</p>
+         </div>
+         <div class="flex">
+        <div class="details1">31%</div><br><br><br><br>
+        <p>7 Trading &nbsp;Days out of <br>30 &nbsp;Days</p>
+        </div>
+        </div>
+        </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div><br><br>
+  
+
+  <div class="gallery-heading">
+  <h2> Build a <span style="color:#c1ff4d;">Strong</span> Community</h2>
+  <p style="color:#c1ff4d;">Join a global network of passionate Tradors. Share Strategies<br>
+  learn from experts, and grow together in a supportive,<br>
+Success driven Environment </p></div><br><br>
+
+  <div class="gallery">
+    <img src="28.png" alt="Handshake 1">
+    <img src="13.png" alt="Business Discussion">
+    <img src="29.jfif" alt="Conference Meeting"></div><br><br>
+    <div class="gallery">
+    <img src="14.png" alt="Handshake 2" class="pic4">
+    <img src="3.jpg" alt="Handshake 2" class="pic5">
+  </div><br><br>
+
+
+  <footer class="footer">
+    <div class="footer-columns">
+      <div class="column">
+        <div class="logo-icon">
+        <img src="traco.png" class="traco">
+        <div class="icons">
+        <i class="fa-brands fa-facebook" style="font-size: 36px;background-color:#caff00;color:black;border-radius: 50px;" ></i>
+        <i class="fa fa-twitter" style="font-size: 36px;background-color:#caff00;color:black;border-radius: 50px;"></i>
+        <i class="fa fa-instagram"  style="font-size: 36px;background-color:#caff00;color:black;border-radius: 50px;"></i>
+        
+        </div></div></div>
+      <div class="column">
+        <h3>Home</h3>
+        <ul>
+          <li><a href="#">Trade Investor</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Blogs</a></li>
+          <li><a href="#">Become a Partner</a></li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>Information</h3>
+        <ul>
+          <li><a href="#">Market Explore</a></li>
+          <li><a href="#">Ready Token</a></li>
+          <li><a href="#">Main Option</a></li>
+          <li><a href="#">File Checking</a></li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#">FAQ's</a></li>
+          <li><a href="#">Blogs</a></li>
+          <li><a href="#">Doc</a></li>
+          <li><a href="#">Press Kit</a></li>
+        </ul>
+      </div>
+      <div class="newsletter">
+        <h3>Newsletter</h3>
+        <form>       
+               <div class="newsletter-bar">
+  <input type="email" placeholder="Enter Your Email" />
+  <button type="submit">Subscribe</button>
+</div></form>
+NFT's are Transforming this way<br>Commerced is Transacted
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
